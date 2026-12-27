@@ -40,4 +40,4 @@
 # debug information files
 *.dwo
 
-.competitive-verifier/bundled
+.competitive-verifier
