@@ -3,8 +3,8 @@
 #include <cassert>
 
 namespace geometry {
-using Real = double;
-constexpr Real EPS = 1e-8;
+using Real = long double;
+constexpr Real EPS = 1e-10;
 
 constexpr int sign(const Real &t) {
   if (t <= -EPS)
