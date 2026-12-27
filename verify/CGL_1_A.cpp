@@ -1,26 +1,27 @@
 #define PROBLEM                                                                \
   "https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=CGL_1_A"
+#define ERROR "0.00000001"
 
 #include <bits/stdc++.h>
 using namespace std;
-
-#include "templates/alias.hpp"
-#include "templates/macro.hpp"
 
 #include "geometry/projection.hpp"
 
 int main() {
   geometry::Point p1, p2;
-  in(p1, p2);
-  int Q;
-  in(Q);
+  cin >> p1 >> p2;
 
-  cout << fixed << setprecision(10);
+  geometry::Line l(p1, p2);
+
+  int Q;
+  cin >> Q;
+
+  cout << fixed << setprecision(15);
 
   while (Q--) {
     geometry::Point x;
-    in(x);
+    cin >> x;
 
-    out(geometry::projection(geometry::Line(p1, p2), x));
+    cout << geometry::projection(l, x) << "\n";
   }
 }
